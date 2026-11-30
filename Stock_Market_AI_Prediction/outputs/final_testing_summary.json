@@ -1,0 +1,11 @@
+{
+    "Total_Tests": 68,
+    "Passed_Tests": 68,
+    "Failed_Tests": 0,
+    "Pass_Percentage": 100.0,
+    "Execution_Time_Seconds": 0.8708194000064395,
+    "Prediction_Time_Milliseconds": 42.94439998921007,
+    "Latest_Recommendation": "HOLD",
+    "Model_Score": 0.5823754789272031,
+    "Test_Accuracy": 0.441340782122905
+}

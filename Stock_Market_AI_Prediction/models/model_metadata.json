@@ -1,0 +1,61 @@
+{
+    "project_name": "AI-Based Stock Market Trading Recommendation System",
+    "model_version": "1.0",
+    "model_type": "DecisionTreeClassifier",
+    "stock_symbol": "RELIANCE",
+    "exchange": "NSE",
+    "feature_columns": [
+        "SMA_20",
+        "SMA_50",
+        "RSI_14",
+        "Daily_Return",
+        "Price_to_SMA_20",
+        "Price_to_SMA_50"
+    ],
+    "target_classes": [
+        "BUY",
+        "HOLD",
+        "SELL"
+    ],
+    "hyperparameters": {
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 10,
+        "min_samples_leaf": 5,
+        "min_samples_split": 40
+    },
+    "actual_tree_depth": 10,
+    "leaf_nodes": 32,
+    "training_records": 1010,
+    "testing_records": 179,
+    "training_start_date": "2022-02-02",
+    "training_end_date": "2026-02-26",
+    "test_start_date": "2026-03-02",
+    "test_end_date": "2026-11-20",
+    "test_metrics": {
+        "Accuracy": 0.441340782122905,
+        "Macro_Precision": 0.3444300642316173,
+        "Macro_Recall": 0.325317548403009,
+        "Macro_F1": 0.3011802232854865,
+        "Weighted_F1": 0.41656892357862657,
+        "Balanced_Accuracy": 0.325317548403009
+    },
+    "baseline_test_metrics": {
+        "Accuracy": 0.5921787709497207,
+        "Macro_Precision": 0.1973929236499069,
+        "Macro_Recall": 0.3333333333333333,
+        "Macro_F1": 0.247953216374269,
+        "Weighted_F1": 0.44049789277663426,
+        "Balanced_Accuracy": 0.3333333333333333
+    },
+    "buy_threshold_percent": 1.0,
+    "sell_threshold_percent": -1.0,
+    "prediction_horizon": "Next trading session",
+    "prediction_timing": "After the current trading session closes",
+    "price_adjustment": "Forward adjustment for 1:1 bonus issue effective 2024-10-28",
+    "latest_available_data": "2026-11-23",
+    "scikit_learn_version": "1.9.1",
+    "saved_at_utc": "2026-11-24T14:59:04.718288+00:00",
+    "probability_limitation": "Estimated class probabilities are not calibrated confidence scores.",
+    "disclaimer": "Educational prototype. Predictive reliability and trading profitability are not established."
+}

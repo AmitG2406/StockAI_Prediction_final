@@ -1,0 +1,69 @@
+Category,Test,Status
+File Integrity,data/cleaned_data.csv,PASS
+File Integrity,data/adjusted_data.csv,PASS
+File Integrity,data/indicator_data.csv,PASS
+File Integrity,data/feature_data.csv,PASS
+File Integrity,data/labeled_data.csv,PASS
+File Integrity,models/decision_tree_model.joblib,PASS
+File Integrity,models/model_metadata.json,PASS
+File Integrity,outputs/latest_recommendation.csv,PASS
+File Integrity,outputs/test_predictions.csv,PASS
+File Integrity,outputs/test_model_comparison.csv,PASS
+File Integrity,outputs/confusion_matrix.csv,PASS
+File Integrity,outputs/classification_report.csv,PASS
+File Integrity,outputs/feature_importance.csv,PASS
+File Integrity,outputs/historical_stock_price.png,PASS
+File Integrity,outputs/moving_average_analysis.png,PASS
+File Integrity,outputs/rsi_analysis.png,PASS
+File Integrity,outputs/daily_return_analysis.png,PASS
+File Integrity,outputs/trading_volume_analysis.png,PASS
+File Integrity,outputs/ai_trading_signals.png,PASS
+File Integrity,outputs/recommendation_probabilities.png,PASS
+File Integrity,app.py,PASS
+File Integrity,.streamlit/config.toml,PASS
+Data Integrity,Cleaned dataset contains 1241 records,PASS
+Data Integrity,No missing values in cleaned dataset,PASS
+Data Integrity,No duplicate trading dates,PASS
+Data Integrity,Trading dates are chronological,PASS
+Data Integrity,Only RELIANCE equity records,PASS
+Data Integrity,Valid OHLC price relationships,PASS
+Data Integrity,Feature dataset contains 1192 records,PASS
+Data Integrity,Labelled dataset contains 1191 records,PASS
+Data Integrity,All six features are finite,PASS
+Data Integrity,RSI values within valid range,PASS
+Data Integrity,Valid target classes,PASS
+Data Integrity,Target dates occur after feature dates,PASS
+Data Integrity,Target labels follow defined thresholds,PASS
+Model Integrity,Saved model is a Decision Tree Classifier,PASS
+Model Integrity,Model accepts six input features,PASS
+Model Integrity,Feature order matches metadata,PASS
+Model Integrity,Model contains all three target classes,PASS
+Model Integrity,Decision Tree depth matches metadata,PASS
+Model Integrity,Leaf count matches metadata,PASS
+Model Integrity,Feature importance sums to one,PASS
+Prediction,Latest prediction is a valid class,PASS
+Prediction,All probabilities are finite and valid,PASS
+Prediction,Class probabilities sum to one,PASS
+Prediction,Latest recommendation matches saved output,PASS
+Prediction,Model score matches saved output,PASS
+Prediction,Latest inference record follows test period,PASS
+Prediction,Repeated predictions are consistent,PASS
+Performance,Independent test dataset contains 179 records,PASS
+Performance,Saved model reproduces all test predictions,PASS
+Performance,Accuracy matches saved metadata,PASS
+Performance,Macro_Precision matches saved metadata,PASS
+Performance,Macro_Recall matches saved metadata,PASS
+Performance,Macro_F1 matches saved metadata,PASS
+Performance,Weighted_F1 matches saved metadata,PASS
+Performance,Balanced_Accuracy matches saved metadata,PASS
+Input Validation,Valid input accepted,PASS
+Input Validation,Missing feature rejected,PASS
+Input Validation,RSI above 100 rejected,PASS
+Input Validation,Negative RSI rejected,PASS
+Input Validation,Missing numeric value rejected,PASS
+Input Validation,Zero moving average rejected,PASS
+Input Validation,Impossible daily return rejected,PASS
+Input Validation,Incorrect feature order rejected,PASS
+Input Validation,RSI boundary 0 handled,PASS
+Input Validation,RSI boundary 100 handled,PASS
+Application,Streamlit application syntax valid,PASS

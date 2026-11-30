@@ -1,0 +1,3 @@
+Model,Training_Macro_F1,Unseen_Macro_F1,Unseen_Dataset,F1_Gap
+Selected candidate,0.4137414637118691,0.36893667861409796,Validation,0.04480478509777114
+Final retrained model,0.4794772535706829,0.3011802232854865,Testing,0.1782970302851964
