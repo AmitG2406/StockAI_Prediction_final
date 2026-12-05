@@ -230,4 +230,3 @@ Open the local URL displayed in your terminal.
 ## Conclusion
 
 stockAI analytics demonstrates the practical application of machine learning in financial market analysis through data preprocessing, feature engineering, decision tree classification, and interactive visualization. 
-the project represents Innovation, Learning, Understanding, Machine intelligence, and Judgment.
